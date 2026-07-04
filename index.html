@@ -1,35 +1,93 @@
 <!DOCTYPE html>
-  <html lang="en">
-  <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Heartless — Privacy Policy</title>
-  <style>
-    body { font-family: Georgia, serif; max-width: 640px; margin: 60px auto; padding: 0 24px; color: #222; line-height: 1.7; }
-    h1 { font-size: 2em; } h2 { margin-top: 2em; }
-  </style>
-  </head>
-  <body>
-  <h1>Heartless Privacy Policy</h1>
-  <p><em>Last updated: May 19, 2026</em></p>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heartless — Privacy Policy</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 640px; margin: 60px auto; padding: 0 24px; color: #222; line-height: 1.7; }
+  h1 { font-size: 2em; } h2 { margin-top: 2em; }
+</style>
+</head>
+<body>
+<h1>Heartless Privacy Policy</h1>
+<p><em>Last updated: July 4, 2026</em></p>
 
-  <h2>What we collect</h2>
-  <p>Heartless does not collect, transmit, or share any personal data. All information stays on your device.</p>
+<h2>The short version</h2>
+<p>Heartless is a card game, not a data business. Your game lives on your device. A small
+stats card — your display name, gameplay statistics, and your Game Center photo — is
+published to Apple's iCloud so people you've played with can see how you stack up; it is
+not searchable and can't be browsed. Anonymized game data helps us improve the AI and
+connection reliability, and you can turn that off. We show no ads, do no tracking, and
+sell nothing.</p>
 
-  <h2>What is stored locally</h2>
-  <ul>
-    <li><strong>Player name</strong> — the name you enter in the lobby, stored on your device only.</li>
-    <li><strong>Game state</strong> — your in-progress game is saved locally so it survives app restarts.</li>
-  </ul>
+<h2>What stays on your device</h2>
+<ul>
+  <li><strong>Player name</strong> — the name you enter in the lobby (your Game Center
+  alias when signed in).</li>
+  <li><strong>Game state</strong> — your in-progress game, saved locally so it survives
+  app restarts.</li>
+  <li><strong>Your record</strong> — lifetime stats, game history, and head-to-head
+  records against people you've played.</li>
+  <li><strong>Cached avatars</strong> — photos other players shared at your table, kept
+  so familiar faces show up next time.</li>
+</ul>
 
-  <h2>Local network</h2>
-  <p>When playing multiplayer, Heartless uses your local network (Wi-Fi or peer-to-peer) to connect with a nearby device. No data is routed
-  through any server — the connection is direct, device to device.</p>
+<h2>Playing nearby</h2>
+<p>Multiplayer uses your local network (Wi-Fi or peer-to-peer Bluetooth) to connect
+directly with nearby devices. During a game, your device shares your display name, your
+Game Center player ID and profile photo (when signed in), and the game itself with the
+other players at your table — device to device, not through any server. The other
+players' devices remember what you shared (your name, photo, and your record against
+them), the same way they'd remember having played you.</p>
 
-  <h2>Third parties</h2>
-  <p>Heartless contains no analytics, crash reporting, advertising SDKs, or any third-party code that accesses the network.</p>
+<h2>Your player card</h2>
+<p>So the people you've played can see your stats even when you're not at the table,
+Heartless publishes a <strong>player card</strong> to Apple's iCloud (CloudKit) when your
+device is signed into iCloud. The card contains:</p>
+<ul>
+  <li>your display name (which defaults to your device's name until you change it);</li>
+  <li>your Game Center player ID, when you're signed into Game Center;</li>
+  <li>your gameplay statistics — games played, wins, moons shot, clean hands, average
+  score, and skill score;</li>
+  <li>your Game Center profile photo, exactly as you've chosen it in Game Center.</li>
+</ul>
+<p>The card is keyed by an app-generated device identifier and is <strong>not searchable
+or browsable</strong> — in practice it can be read only by players who have been at a
+table with you. It is rewritten after each game to mirror your current state: if you
+remove or change your Game Center photo, your card follows. If you'd like your card
+deleted entirely, contact us (below) and we'll remove it.</p>
 
-  <h2>Contact</h2>
-  <p>Questions? <a href="https://github.com/kirkyoder/heartless-privacy/issues">Open an issue on GitHub</a>.</p>
-  </body>
-  </html>
+<h2>Game Center and iCloud</h2>
+<p>Game Center is optional — Heartless plays fully signed out. When signed in, your
+scores, achievements, and leaderboard standings are handled by Apple's Game Center under
+<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Heartless also
+uses iCloud key-value storage to sync <em>your own</em> records between <em>your own</em>
+devices; we cannot read that data.</p>
+
+<h2>Anonymized game data</h2>
+<p>To improve the AI and diagnose connection problems, Heartless can upload anonymized
+telemetry to our database (hosted on Google Firebase):</p>
+<ul>
+  <li><strong>Round logs</strong> — the cards played in a round and the AI's decisions,
+  with player names removed.</li>
+  <li><strong>Connectivity diagnostics</strong> — technical logs about Bluetooth/network
+  connection attempts, including an app-generated device identifier, your device model,
+  and OS version. Player names are scrubbed before upload.</li>
+</ul>
+<p>This is controlled by the <strong>"Share anonymous game data"</strong> switch in the
+in-game options menu. It is on by default; turning it off stops all uploads.</p>
+
+<h2>What we don't do</h2>
+<p>No advertising, no tracking across apps or websites, no sale or sharing of data with
+data brokers, and no analytics SDKs beyond the database uploads described above.</p>
+
+<h2>Changes</h2>
+<p>If Heartless starts handling data differently, this policy will be updated and the
+date above will change.</p>
+
+<h2>Contact</h2>
+<p>Questions, or want your player card deleted?
+<a href="https://github.com/kirkyoder/heartless-privacy/issues">Open an issue on GitHub</a>.</p>
+</body>
+</html>
